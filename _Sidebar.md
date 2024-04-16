@@ -4,12 +4,12 @@
 
 # Common Functions/Cmdlets
 
-- Set-GoogleWorkspaceConfigFilePath
-- Set-GoogleWorkspaceTokensFilePath
-- Set-GoogleWorkspaceScopes
-- Get-GoogleWorkspaceAuthTokensFromFile
-- Connect-GoogleWorkspace
-- Get-GoogleWorkspaceConfig
+- [Set-GoogleWorkspaceConfigFilePath]()
+- [Set-GoogleWorkspaceTokensFilePath]()
+- [Set-GoogleWorkspaceScopes]()
+- [Get-GoogleWorkspaceAuthTokensFromFile]()
+- [Connect-GoogleWorkspace]()
+- [Get-GoogleWorkspaceConfig]()
 
 # Endpoints
 

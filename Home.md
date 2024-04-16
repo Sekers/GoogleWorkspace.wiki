@@ -1,4 +1,4 @@
-Welcome to the GoogleWorkspace PowerShell Modile wiki!
+Welcome to the GoogleWorkspace PowerShell Module wiki!
 
 Documentation coming.
 

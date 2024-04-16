@@ -23,7 +23,6 @@
 - [Get-GoogleClassroomCoursesStudentsList]()
 - [Get-GoogleClassroomCoursesTeachersList]()
 - [Get-GoogleClassroomUserProfile]()
-- [Get-GoogleAdminUser]()
 - [New-GoogleClassroomCourse]()
 - [New-GoogleClassroomCourseAlias]()
 - [New-GoogleClassroomCourseStudent]()

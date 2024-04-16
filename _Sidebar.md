@@ -1,4 +1,4 @@
-# SKYAPI Basics
+# GoogleWorkspace Basics
 
 - [Getting Started with GoogleWorkspace](../wiki)
 
